@@ -1,0 +1,211 @@
+/* *{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html,body{
+    width:100%;
+    height: 100%;
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(90deg, #BEDCFAff, #9FBEF8ff, rgb(239, 128, 247), #6182F5ff, #4264F3ff, #2346F2ff, #0428F0ff);
+    color: #fff;
+    padding-top: 4%;
+    padding-left: 10%;
+}
+.container h1{
+    display: flex;
+    align-items: center;
+    font-size: 35px;
+    font-weight: 600;
+}
+.container h1 img{
+    width: 60px;
+}
+.container button img{
+    width: 25px;
+    margin-right: 8px;
+}
+.container button{
+    display: flex;
+    align-items: center;
+    background:linear-gradient(#9418fd, #571094 );
+    color: #fff;
+    font-size: 16px;
+    outline: 0;
+    border: 0;
+    border-radius: 40px;
+    padding: 15px 25px;
+    margin: 30px 0 20px;
+    cursor: pointer;
+}
+.input-box{
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    min-height: 150px;
+    background: #fff;
+    color: #333;
+    padding: 20px;
+    margin: 20px 0;
+    outline: none;
+    border-radius: 5px;
+}
+.input-box img{
+    width: 25px;
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    cursor: pointer;
+} */
+ *{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', Arial, sans-serif;
+}
+
+html,body{
+    width:100%;
+    height: 100%;
+    background: #f3f4f7;
+}
+
+/*  Main container styling */
+.container{
+    width: 100%;
+    min-height: 100vh;
+    padding: 40px 20px;
+    background: linear-gradient(135deg, #9ab8ff, #b57bff, #ff85d0);
+    background-size: 400% 400%;
+    animation: gradientFlow 12s ease infinite;
+    color: #fff;
+}
+
+/* Gradient background animation */
+@keyframes gradientFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/*  Notes heading */
+.container h1{
+    display: flex;
+    align-items: center;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.container h1 img{
+    width: 50px;
+    margin-right: 12px;
+}
+
+/*  Create button modern style */
+.container button{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffffff1a;
+    backdrop-filter: blur(10px);
+    border: 1px solid #ffffff40;
+    color: #fff;
+    font-size: 18px;
+    padding: 14px 28px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.container button:hover{
+    background: #ffffff30;
+    transform: translateY(-2px);
+}
+
+.container button img{
+    width: 24px;
+}
+
+/*  Notes container spacing */
+.notes-container{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/*  Modern Note Card */
+.input-box{
+    position: relative;
+    width: 100%;
+    max-width: 550px;
+    min-height: 160px;
+    padding: 20px;
+    background: #ffffffcc;
+    backdrop-filter: blur(8px);
+    border-radius: 16px;
+    border: 1px solid #ffffff80;
+    color: #333;
+    outline: none;
+    font-size: 18px;
+    line-height: 1.5;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.input-box:focus{
+    transform: scale(1.02);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/*  Delete icon */
+.input-box img{
+    width: 26px;
+    position: absolute;
+    bottom: 12px;
+    right: 12px;
+    opacity: 0.7;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.input-box img:hover{
+    opacity: 1;
+    transform: scale(1.1);
+}
+
+.input-box::after {
+    content: "Edited: 12:40 PM";
+    position: absolute;
+    bottom: 40px;
+    right: 20px;
+    font-size: 12px;
+    color: #777;
+}
+
+
+/*  Mobile responsive */
+@media screen and (max-width: 600px){
+    .container{
+        padding: 30px 15px;
+    }
+
+    .container h1{
+        font-size: 32px;
+    }
+
+    .container button{
+        width: 100%;
+        justify-content: center;
+    }
+
+    .input-box{
+        max-width: 100%;
+        font-size: 16px;
+    }
+}
